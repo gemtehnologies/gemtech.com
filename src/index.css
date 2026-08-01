@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-primary: #1e3a8a; /* Blue 900 */
+  --color-primary-light: #2563eb; /* Blue 600 */
+  --color-secondary: #dc2626; /* Red 600 */
+  --color-accent: #f8fafc; /* Slate 50 */
+  
+  --font-sans: 'Inter', system-ui, sans-serif;
+  --font-heading: 'Poppins', system-ui, sans-serif;
+}
+
+body {
+  font-family: var(--font-sans);
+  color: #334155;
+  background-color: #ffffff;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.dark body,
+body.dark {
+  color: #e2e8f0;
+  background-color: #020617;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+}
+
+.glass-panel {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.dark .glass-panel {
+  background: rgba(15, 23, 42, 0.8);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Hide floating widgets when portfolio modal is open */
+body.hide-floating-buttons .floating-widget,
+body.hide-floating-buttons #live-chat-widget-container {
+  display: none !important;
+}
+
+
+/* Hide floating widgets when form is focused */
+body:has(.contact-form:focus-within) .floating-widget,
+body:has(.contact-form:focus-within) #live-chat-widget-container {
+  display: none !important;
+}
+
+body:has(.newsletter-form:focus-within) .floating-widget,
+body:has(.newsletter-form:focus-within) #live-chat-widget-container {
+  display: none !important;
+}

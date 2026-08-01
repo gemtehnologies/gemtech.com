@@ -1,0 +1,84 @@
+{
+  "projects": [
+    {
+      "id": "1",
+      "title": "Luxury Mansion Ceiling",
+      "location": "Banana Island, Lagos",
+      "category": "Residential",
+      "image": "https://images.unsplash.com/photo-1600607688969-a5bfcd64bd28?w=800&q=80",
+      "date": "2023-11-15",
+      "description": "Premium curved POP ceiling with ambient blue lighting."
+    },
+    {
+      "id": "2",
+      "title": "Grand Hotel Lobby",
+      "location": "Victoria Island",
+      "category": "Commercial",
+      "image": "https://images.unsplash.com/photo-1542314831-c534f446ac05?w=800&q=80",
+      "date": "2023-09-02",
+      "description": "Multi-layered decorative plaster with gold accents."
+    },
+    {
+      "id": "3",
+      "title": "Modern Office Complex",
+      "location": "Abuja",
+      "category": "Office",
+      "image": "https://images.unsplash.com/photo-1497366216548-37526070297c?w=800&q=80",
+      "date": "2024-01-20",
+      "description": "Clean, minimal acoustic POP ceiling for corporate environment."
+    }
+  ],
+  "messages": [
+    {
+      "id": "1785290113358",
+      "date": "2026-07-29T01:55:13.358Z",
+      "name": "Ochonma Chinedu ",
+      "phone": "08105878504",
+      "email": "ochonmachinedu1@gmail.com",
+      "projectType": "Wall Mouldings & Trims",
+      "location": "Zuba",
+      "budget": "",
+      "message": "Very bad"
+    }
+  ],
+  "admins": [
+    {
+      "id": "admin-1",
+      "name": "Chinedu Ochonma",
+      "email": "admin@gemtech.com.ng",
+      "password": "Chinedu@081632",
+      "role": "Super Admin",
+      "permissions": ["projects", "content", "messages", "admins"],
+      "status": "Active",
+      "createdAt": "2026-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "admin-2",
+      "name": "Sarah Content Manager",
+      "email": "editor@gemtech.com.ng",
+      "password": "Editor@123456",
+      "role": "Content Editor",
+      "permissions": ["projects", "content"],
+      "status": "Active",
+      "createdAt": "2026-02-15T00:00:00.000Z"
+    }
+  ],
+  "resetTokens": {},
+  "siteContent": {
+    "contact": {
+      "address": "Central Mosque, AYA, Abuja, Nigeria",
+      "phone": "+234 8143578340",
+      "whatsapp": "08067209329",
+      "email": "info@natasandupop.com",
+      "hours": "Monday - Saturday: 8:00 AM - 6:00 PM"
+    },
+    "hero": {
+      "badge": "Premium POP Ceiling Designers in Nigeria",
+      "heading": "Transforming Ceilings Into Masterpieces yeah",
+      "subheading": "Where quality craftsmanship meets modern interior design. We create stunning POP ceilings that elevate every space—from luxury homes to grand commercial projects across Nigeria.",
+      "ctaQuote": "Request a Quote",
+      "ctaProjects": "View Our Projects",
+      "bgImage": "https://images.unsplash.com/photo-1600607688969-a5bfcd64bd28?q=80&w=2000&auto=format&fit=crop"
+    }
+  }
+}
